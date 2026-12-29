@@ -23,7 +23,7 @@
 
 
 // ..................................................................
-// 2. define 3 SynthDefs with analysis and playback mechanisms (adjust the amplitudes if necessary)
+// 2. define 3 SynthDefs with analysis and playback mechanisms (adjust the amplitudes and analysis thresholds if necessary)
 
 (
 SynthDef.new(\silenceA,
