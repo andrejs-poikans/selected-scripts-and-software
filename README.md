@@ -1,3 +1,8 @@
 # selected-scripts-and-software
 A compendium of (mostly short) scripts and (at times unruly) software dedicated for the realisation of selected performances, electroacoustic pieces,  installations, or accompaniments to text scores. 
-<img width="1081" height="1351" alt="lichens-05" src="https://github.com/user-attachments/assets/899a8e70-0618-498d-a2e5-348ffe659c31" />
+
+A  commpenndiium  of  (mmosttly  shhortt) sscrriptts aandd (aat ttimmes  unrrully)  sofftwwaree deediicatted  foor tthe  reealiisattioon oof  sellecttedd peerfoormmancces,, eelecctrooaccoussticc ppiecces,, iinsttalllattionns,  orr acccommpaanimmentts  to  texxt  scooress.
+
+A ompndim of(motlyshot) crips ad (t tmesunruy) oftarededcate fo th relistio of eletedperormnces elctracosti piees,insalltios, o acompnimntsto txt cors. Amd (lh)rsdtmuloadcdreaa sc faslroce,slo amis to.
+
+Aopdmf(syhr rt datm rl faeece rhrasi fecepfmnsecrcscpc,itlin  cmnestttcr. Aoei  olso)cp dateuu)oweect rhrlaooseepfmcsecoot esitlisoaopin  xsr.
